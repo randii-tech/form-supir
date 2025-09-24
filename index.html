@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Praktikum Pemrograman Web</title>
+</head>
+<body>
+            <!--Tabel 1-->
+    <table>
+        <h2><center>Form Manajemen Supir</center></h2>
+            <!--Nama-->
+        <tr>
+            <td>Nama :</td>
+            <td><input type="text" name="nama"></td>
+        </tr>
+
+            <!--Email-->
+        <tr>
+            <td>Email :</td>
+            <td><input type="email" name="email"></td>
+        </tr>
+            
+            <!--No. Telepon-->
+        <tr>
+            <td>No. Telepon :</td>
+            <td><input type="text" name="nomor"></td>
+        </tr>
+
+            <!--Pilih Destinasi-->
+        <tr>
+            <td>Pilih Destinasi :</td>
+            <td><select>
+                    <option>***** Pilih Destinasi *****</option>
+                    <option value="medan">Medan</option>
+                    <option value="siantar">Pematang Siantar</option>
+                    <option value="prapat">Prapat</option>
+                    <option value="padang">Padang</option>
+                    <option value="bukit">Bukittinggi</option>
+                    <option value="pekan">Pekanbaru</option>
+                    <option value="aceh">Banda Aceh</option>
+                    <option value="jakarta">Jakarta</option>
+                    <option value="semarang">Semarang</option>
+                    <option value="jogja">Yogyakarta</option>
+                    <option value="surabaya">Surabaya</option>
+                    <option value="malang">Malang</option>
+                    <option value="denpasar">Denpasar</option>
+                    <option value="kupang">Kupang</option>
+                    <option value="makassar">Makassar</option>
+                    <option value="jayapura">Jayapura</option>
+                    <option value="timika">Timika</option>
+                </select></td>
+        </tr>
+
+            <!--Tanggal Keberangkatan-->
+        <tr>
+            <td>Tanggal Keberangkatan :</td>
+            <td><input type="date" name="tanggal"></td>
+        </tr>
+
+            <!--Waktu Keberangkatan-->
+        <tr>
+            <td>Waktu Keberangkatan :</td>
+            <td><input type="time" name="waktu"></td>
+        </tr>
+
+            <!--Jumlah Penumpang-->
+        <tr>
+            <td>Jumlah Penumpang Yang Dibawa :</td>
+            <td><input type="number" name="jumlah"></td>
+        </tr>
+
+            <!--Pilih Armada-->
+        <tr>
+            <td>Pilih Armada :</td>
+            <td><input type="radio" name="armada" value="hiace">Hiace
+                <input type="radio" name="armada" value="bus">Bus Laksana
+                <input type="radio" name="armada" value="innova">Kijang Innova
+                <input type="radio" name="armada" value="mercy">Mercedez-Benz 10000 OH
+            </td>
+        </tr>
+    </table>
+    
+    <!--Tabel 2-->
+    <h3>Validasi Kesiapan Supir</h3>
+    <table border="1" cellspacing="0">
+        <tr>
+            <th><center>&nbsp; No &nbsp;</center></th>
+            <th><center>&nbsp; Kondisi &nbsp;</center></th>
+            <th><center>&nbsp; Status &nbsp;</center></th>
+        </tr>
+
+        <tr>
+            <td><center>&nbsp; 1 &nbsp;</center></td>
+            <td>&nbsp; Apakah supir sedang dalam kondisi ngantuk berat? &nbsp;</td>
+            <td><center><input type="checkbox"></center></td>
+        </tr>
+
+        <tr>
+            <td><center> &nbsp; 2 &nbsp;</center></td>
+            <td>&nbsp; Pastiin supir dalam keadaan sehat &nbsp;</td>
+            <td><center><input type="checkbox"></center></td>
+        </tr>
+
+        <tr>
+            <td><center> &nbsp; 3 &nbsp;</center></td>
+            <td>&nbsp; Pastikan supir tidak dalam pengaruh obat terlarang dan minum minuman yang memabukkan &nbsp;</td>
+            <td><center><input type="checkbox"></center></td>
+        </tr>
+    </table>
+
+        <!--Upload File-->
+    <br><tr>
+            <td>Upload File Kerja &nbsp;&nbsp;&nbsp;</td>
+            <td><input type="file"</td>
+    </tr>
+
+        <!--Button Daftar-->
+    <br><br><center><input type="submit" value="Daftar"></center>
+</body>
+</html>
